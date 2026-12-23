@@ -7,11 +7,11 @@
 **Libraries & Standards:** OpenMP (`critical`, `atomic`, `omp_lock_t`, `barrier`) · POSIX Threads (`pthread`, `semaphore.h`)  
 **Platform:** Ubuntu Linux (64-bit) · GCC with `-fopenmp` and `-pthread` · Multi-core x86_64  
 
-[![GitHub Repo](https://img.shields.io/badge/GitHub-pgc__lab__exp3-blue?logo=github)](https://github.com/yashw-1407/pgc_lab_exp3)
-[![Mechanisms](https://img.shields.io/badge/Mechanisms-None%20%7C%20Critical%20%7C%20Atomic%20%7C%20Lock%20%7C%20Barrier%20%7C%20Semaphore-1f2937)](https://github.com/yashw-1407/pgc_lab_exp3)
-[![Language](https://img.shields.io/badge/Language-C-2563eb)](https://github.com/yashw-1407/pgc_lab_exp3)
-[![Programs](https://img.shields.io/badge/Programs-6%20C%20Benchmarks-16a34a)](https://github.com/yashw-1407/pgc_lab_exp3)
-[![Fastest Correct](https://img.shields.io/badge/Fastest%20Correct-Atomic%20(Hardware%20Assisted)-ea580c)](https://github.com/yashw-1407/pgc_lab_exp3)
+[![GitHub Repo](https://img.shields.io/badge/GitHub-pgc__lab__exp3-blue?logo=github)](https://github.com/Sushil-419/pgc_lab_exp3)
+[![Mechanisms](https://img.shields.io/badge/Mechanisms-None%20%7C%20Critical%20%7C%20Atomic%20%7C%20Lock%20%7C%20Barrier%20%7C%20Semaphore-1f2937)](https://github.com/Sushil-419/pgc_lab_exp3)
+[![Language](https://img.shields.io/badge/Language-C-2563eb)](https://github.com/Sushil-419/pgc_lab_exp3)
+[![Programs](https://img.shields.io/badge/Programs-6%20C%20Benchmarks-16a34a)](https://github.com/Sushil-419/pgc_lab_exp3)
+[![Fastest Correct](https://img.shields.io/badge/Fastest%20Correct-Atomic%20(Hardware%20Assisted)-ea580c)](https://github.com/Sushil-419/pgc_lab_exp3)
 
 </div>
 
